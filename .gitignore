@@ -1,0 +1,5 @@
+USER_CONFIG.personal.md
+USER_CONFIG.vps.md
+.DS_Store
+*.log
+*.tmp
